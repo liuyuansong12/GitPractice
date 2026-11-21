@@ -3,3 +3,9 @@
 This is my first Git practice project.
 
 I am learning Git with VS Code.
+
+## What I am learning
+
+- Git basics
+- Version control
+- Branch management
