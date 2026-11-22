@@ -12,4 +12,4 @@ I am learning Git with VS Code.
 
 ## Feature Branch
 
-This is my first feature branch.
+This feature was integrated into the main branch.
