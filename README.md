@@ -9,3 +9,7 @@ I am learning Git with VS Code.
 - Git basics
 - Version control
 - Branch management
+
+## Feature Branch
+
+This is my first feature branch.
