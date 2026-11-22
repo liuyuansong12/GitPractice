@@ -14,3 +14,7 @@ I am learning Git with VS Code.
 
 This feature was integrated into the main branch.
 This feature was developed independently.
+
+## Revert Practice
+
+This commit will be reverted.
