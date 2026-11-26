@@ -14,3 +14,6 @@ I am learning Git with VS Code.
 
 This feature was integrated into the main branch.
 This feature was developed independently.
+## Remote Update
+
+I am practicing Git fetch and pull.
