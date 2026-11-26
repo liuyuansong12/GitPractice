@@ -2,7 +2,7 @@
 
 This is my first Git practice project.
 
-I am learning Git with VS Code.
+I am learning Git and GitHub with VS Code.
 
 ## What I am learning
 
